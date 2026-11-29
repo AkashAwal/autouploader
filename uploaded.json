@@ -760,11 +760,13 @@
     "17_uKaxgoqLZqbGlrOIK0gl6GvepjoUIj",
     "BrlRFYaI",
     "1F568zw2ZpgsELJ-4eu5p0TrPCT2GaVnQ",
-    "tytlEKbD"
+    "tytlEKbD",
+    "1lEG2TIk8o4E293RQX4rgFT7oTic-xeqF",
+    "U7tDUIBb"
   ],
   "channel_counts": {
-    "AI Tools": 424,
-    "Sigma Mindset Shorts": 337
+    "AI Tools": 425,
+    "Sigma Mindset Shorts": 338
   },
   "youtube_videos": [
     {
@@ -4176,6 +4178,16 @@
       "youtube_id": "HQzFU8AHoGQ",
       "channel": "Sigma Mindset Shorts",
       "title": "The Difference Between Rich Men and Broke Men"
+    },
+    {
+      "youtube_id": "8vkLSVskntI",
+      "channel": "AI Tools",
+      "title": "AI Tools That Will Change Your Life in 2026"
+    },
+    {
+      "youtube_id": "2XjFatapxF8",
+      "channel": "Sigma Mindset Shorts",
+      "title": "How Focused Men Build Generational Wealth"
     }
   ],
   "daily_slots": {
@@ -4183,12 +4195,18 @@
       "2026-11-28": [
         "morning",
         "evening"
+      ],
+      "2026-11-29": [
+        "morning"
       ]
     },
     "Sigma Mindset Shorts": {
       "2026-11-28": [
         "morning",
         "evening"
+      ],
+      "2026-11-29": [
+        "morning"
       ]
     }
   }
