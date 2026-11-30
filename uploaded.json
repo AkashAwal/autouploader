@@ -764,11 +764,13 @@
     "1lEG2TIk8o4E293RQX4rgFT7oTic-xeqF",
     "U7tDUIBb",
     "1jFXQSUcwD96v4OX46ez9eCtJrQmNpqYf",
-    "Q203VYRa"
+    "Q203VYRa",
+    "1iinsv3ChUwbtTxU3NYK1Kcq89mX2VUO7",
+    "E60xSCRJ"
   ],
   "channel_counts": {
-    "AI Tools": 426,
-    "Sigma Mindset Shorts": 339
+    "AI Tools": 427,
+    "Sigma Mindset Shorts": 340
   },
   "youtube_videos": [
     {
@@ -4200,6 +4202,16 @@
       "youtube_id": "VyPwirVRaq8",
       "channel": "Sigma Mindset Shorts",
       "title": "Stop Seeking Validation and Start Making Money"
+    },
+    {
+      "youtube_id": "S1wwtfrcWF4",
+      "channel": "AI Tools",
+      "title": "Free AI Tools to Grow Your Business Fast"
+    },
+    {
+      "youtube_id": "4scvWokmZEo",
+      "channel": "Sigma Mindset Shorts",
+      "title": "The Friend Group That Will Make You Rich"
     }
   ],
   "daily_slots": {
@@ -4207,12 +4219,18 @@
       "2026-11-29": [
         "morning",
         "evening"
+      ],
+      "2026-11-30": [
+        "morning"
       ]
     },
     "Sigma Mindset Shorts": {
       "2026-11-29": [
         "morning",
         "evening"
+      ],
+      "2026-11-30": [
+        "morning"
       ]
     }
   }
