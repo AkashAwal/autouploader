@@ -766,11 +766,13 @@
     "1jFXQSUcwD96v4OX46ez9eCtJrQmNpqYf",
     "Q203VYRa",
     "1iinsv3ChUwbtTxU3NYK1Kcq89mX2VUO7",
-    "E60xSCRJ"
+    "E60xSCRJ",
+    "1zScup0VOx7gD7V5PQFAGrTkdU2AwO3z9",
+    "VyljFQDa"
   ],
   "channel_counts": {
-    "AI Tools": 427,
-    "Sigma Mindset Shorts": 340
+    "AI Tools": 428,
+    "Sigma Mindset Shorts": 341
   },
   "youtube_videos": [
     {
@@ -4212,6 +4214,16 @@
       "youtube_id": "4scvWokmZEo",
       "channel": "Sigma Mindset Shorts",
       "title": "The Friend Group That Will Make You Rich"
+    },
+    {
+      "youtube_id": "6j78Pl3L-70",
+      "channel": "AI Tools",
+      "title": "AI Tools to Work Smarter Not Harder in 2026"
+    },
+    {
+      "youtube_id": "csS1gKKqg1U",
+      "channel": "Sigma Mindset Shorts",
+      "title": "How to Develop an Unbreakable Mindset"
     }
   ],
   "daily_slots": {
@@ -4221,7 +4233,8 @@
         "evening"
       ],
       "2026-11-30": [
-        "morning"
+        "morning",
+        "evening"
       ]
     },
     "Sigma Mindset Shorts": {
@@ -4230,7 +4243,8 @@
         "evening"
       ],
       "2026-11-30": [
-        "morning"
+        "morning",
+        "evening"
       ]
     }
   }
