@@ -768,11 +768,13 @@
     "1iinsv3ChUwbtTxU3NYK1Kcq89mX2VUO7",
     "E60xSCRJ",
     "1zScup0VOx7gD7V5PQFAGrTkdU2AwO3z9",
-    "VyljFQDa"
+    "VyljFQDa",
+    "10XJxIP7xM9bLqvG_X28GSeSAbML1rN2J",
+    "R311WSAY"
   ],
   "channel_counts": {
-    "AI Tools": 428,
-    "Sigma Mindset Shorts": 341
+    "AI Tools": 429,
+    "Sigma Mindset Shorts": 342
   },
   "youtube_videos": [
     {
@@ -4224,27 +4226,35 @@
       "youtube_id": "csS1gKKqg1U",
       "channel": "Sigma Mindset Shorts",
       "title": "How to Develop an Unbreakable Mindset"
+    },
+    {
+      "youtube_id": "ubKOwiqI5kI",
+      "channel": "AI Tools",
+      "title": "The Best AI Tools Nobody Is Talking About"
+    },
+    {
+      "youtube_id": "rf-sWOr_hLA",
+      "channel": "Sigma Mindset Shorts",
+      "title": "Women Respect Men Who Have These Qualities"
     }
   ],
   "daily_slots": {
     "AI Tools": {
-      "2026-11-29": [
-        "morning",
-        "evening"
-      ],
       "2026-11-30": [
         "morning",
         "evening"
+      ],
+      "2026-12-01": [
+        "morning"
       ]
     },
     "Sigma Mindset Shorts": {
-      "2026-11-29": [
-        "morning",
-        "evening"
-      ],
       "2026-11-30": [
         "morning",
         "evening"
+      ],
+      "2026-12-01": [
+        "morning"
       ]
     }
   }
