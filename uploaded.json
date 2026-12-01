@@ -770,11 +770,13 @@
     "1zScup0VOx7gD7V5PQFAGrTkdU2AwO3z9",
     "VyljFQDa",
     "10XJxIP7xM9bLqvG_X28GSeSAbML1rN2J",
-    "R311WSAY"
+    "R311WSAY",
+    "17M-SGz6knUH7V4rYKO20kPOYbj2Bm-ew",
+    "IjslUaaQ"
   ],
   "channel_counts": {
-    "AI Tools": 429,
-    "Sigma Mindset Shorts": 342
+    "AI Tools": 430,
+    "Sigma Mindset Shorts": 343
   },
   "youtube_videos": [
     {
@@ -4236,6 +4238,16 @@
       "youtube_id": "rf-sWOr_hLA",
       "channel": "Sigma Mindset Shorts",
       "title": "Women Respect Men Who Have These Qualities"
+    },
+    {
+      "youtube_id": "ZAZhYkF_Npw",
+      "channel": "AI Tools",
+      "title": "How to Start a Business From Home With AI"
+    },
+    {
+      "youtube_id": "forNWjF2QWA",
+      "channel": "Sigma Mindset Shorts",
+      "title": "Build Yourself Before You Build Anything Else"
     }
   ],
   "daily_slots": {
@@ -4245,7 +4257,8 @@
         "evening"
       ],
       "2026-12-01": [
-        "morning"
+        "morning",
+        "evening"
       ]
     },
     "Sigma Mindset Shorts": {
@@ -4254,7 +4267,8 @@
         "evening"
       ],
       "2026-12-01": [
-        "morning"
+        "morning",
+        "evening"
       ]
     }
   }
