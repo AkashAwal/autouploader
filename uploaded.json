@@ -774,11 +774,13 @@
     "17M-SGz6knUH7V4rYKO20kPOYbj2Bm-ew",
     "IjslUaaQ",
     "1QEYHo-DvZSOuAIz3NZJ9OhL71TXkTjdg",
-    "5qk33KLR"
+    "5qk33KLR",
+    "1ID54T3XbDARlf5-kx3MJG5KmNCsE3BYT",
+    "lutnzSJC"
   ],
   "channel_counts": {
-    "AI Tools": 431,
-    "Sigma Mindset Shorts": 344
+    "AI Tools": 432,
+    "Sigma Mindset Shorts": 345
   },
   "youtube_videos": [
     {
@@ -4260,6 +4262,16 @@
       "youtube_id": "7F-KxyL0n2s",
       "channel": "Sigma Mindset Shorts",
       "title": "The Morning Routine That Changed My Financial Life"
+    },
+    {
+      "youtube_id": "qmfWmqPife4",
+      "channel": "AI Tools",
+      "title": "Make Money Online With These AI Tools in 2026"
+    },
+    {
+      "youtube_id": "E8ICqANhK80",
+      "channel": "Sigma Mindset Shorts",
+      "title": "Why Smart People Stay Broke and What to Do About It"
     }
   ],
   "daily_slots": {
@@ -4269,7 +4281,8 @@
         "evening"
       ],
       "2026-12-02": [
-        "morning"
+        "morning",
+        "evening"
       ]
     },
     "Sigma Mindset Shorts": {
@@ -4278,7 +4291,8 @@
         "evening"
       ],
       "2026-12-02": [
-        "morning"
+        "morning",
+        "evening"
       ]
     }
   }
