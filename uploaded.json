@@ -778,11 +778,13 @@
     "1ID54T3XbDARlf5-kx3MJG5KmNCsE3BYT",
     "lutnzSJC",
     "1WymTloQOhSgo9qfbd_ZswTWzEwTBo1w3",
-    "w7t1iQyC"
+    "w7t1iQyC",
+    "1m0mRuj0QjuELsbwVf39AaKlpPyEOA7ou",
+    "hqlXhKYR"
   ],
   "channel_counts": {
-    "AI Tools": 433,
-    "Sigma Mindset Shorts": 346
+    "AI Tools": 434,
+    "Sigma Mindset Shorts": 347
   },
   "youtube_videos": [
     {
@@ -4284,6 +4286,16 @@
       "youtube_id": "xWXU4i1wDbU",
       "channel": "Sigma Mindset Shorts",
       "title": "Real Men Build Empires Not Excuses"
+    },
+    {
+      "youtube_id": "SoMEGd2Ex6w",
+      "channel": "AI Tools",
+      "title": "Build a Business With AI and Zero Experience"
+    },
+    {
+      "youtube_id": "RIsc1pI6oJ8",
+      "channel": "Sigma Mindset Shorts",
+      "title": "Your Mindset Is Your Net Worth"
     }
   ],
   "daily_slots": {
@@ -4293,7 +4305,8 @@
         "evening"
       ],
       "2026-12-03": [
-        "morning"
+        "morning",
+        "evening"
       ]
     },
     "Sigma Mindset Shorts": {
@@ -4302,7 +4315,8 @@
         "evening"
       ],
       "2026-12-03": [
-        "morning"
+        "morning",
+        "evening"
       ]
     }
   }
