@@ -782,11 +782,13 @@
     "1m0mRuj0QjuELsbwVf39AaKlpPyEOA7ou",
     "hqlXhKYR",
     "1FsBsSingVPjoBwizR4qEu0vSBVn-gzch",
-    "R29x0aJS"
+    "R29x0aJS",
+    "1w8aK1srrZhJizuWv-eUQWiw1Hja4uoA9",
+    "h2sHnQIJ"
   ],
   "channel_counts": {
-    "AI Tools": 435,
-    "Sigma Mindset Shorts": 348
+    "AI Tools": 436,
+    "Sigma Mindset Shorts": 349
   },
   "youtube_videos": [
     {
@@ -4308,6 +4310,16 @@
       "youtube_id": "u40i4gaBsUc",
       "channel": "Sigma Mindset Shorts",
       "title": "How to Attract Wealth Through Discipline"
+    },
+    {
+      "youtube_id": "MqXUKqisbFs",
+      "channel": "AI Tools",
+      "title": "Secret AI Tools Successful People Use Daily"
+    },
+    {
+      "youtube_id": "TWvzeOCLE9w",
+      "channel": "Sigma Mindset Shorts",
+      "title": "The Power of Saying No to the Wrong People"
     }
   ],
   "daily_slots": {
@@ -4317,7 +4329,8 @@
         "evening"
       ],
       "2026-12-04": [
-        "morning"
+        "morning",
+        "evening"
       ]
     },
     "Sigma Mindset Shorts": {
@@ -4326,7 +4339,8 @@
         "evening"
       ],
       "2026-12-04": [
-        "morning"
+        "morning",
+        "evening"
       ]
     }
   }
