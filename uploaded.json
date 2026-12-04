@@ -780,11 +780,13 @@
     "1WymTloQOhSgo9qfbd_ZswTWzEwTBo1w3",
     "w7t1iQyC",
     "1m0mRuj0QjuELsbwVf39AaKlpPyEOA7ou",
-    "hqlXhKYR"
+    "hqlXhKYR",
+    "1FsBsSingVPjoBwizR4qEu0vSBVn-gzch",
+    "R29x0aJS"
   ],
   "channel_counts": {
-    "AI Tools": 434,
-    "Sigma Mindset Shorts": 347
+    "AI Tools": 435,
+    "Sigma Mindset Shorts": 348
   },
   "youtube_videos": [
     {
@@ -4296,27 +4298,35 @@
       "youtube_id": "RIsc1pI6oJ8",
       "channel": "Sigma Mindset Shorts",
       "title": "Your Mindset Is Your Net Worth"
+    },
+    {
+      "youtube_id": "DLp4taOhNN8",
+      "channel": "AI Tools",
+      "title": "AI Tools Changing the Way We Work in 2026"
+    },
+    {
+      "youtube_id": "u40i4gaBsUc",
+      "channel": "Sigma Mindset Shorts",
+      "title": "How to Attract Wealth Through Discipline"
     }
   ],
   "daily_slots": {
     "AI Tools": {
-      "2026-12-02": [
-        "morning",
-        "evening"
-      ],
       "2026-12-03": [
         "morning",
         "evening"
+      ],
+      "2026-12-04": [
+        "morning"
       ]
     },
     "Sigma Mindset Shorts": {
-      "2026-12-02": [
-        "morning",
-        "evening"
-      ],
       "2026-12-03": [
         "morning",
         "evening"
+      ],
+      "2026-12-04": [
+        "morning"
       ]
     }
   }
