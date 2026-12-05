@@ -786,11 +786,13 @@
     "1w8aK1srrZhJizuWv-eUQWiw1Hja4uoA9",
     "h2sHnQIJ",
     "1bKcx0T5VCEddur40X_rDrawPpFoGgnYW",
-    "Zi8TFC6B"
+    "Zi8TFC6B",
+    "1J1GTXzdu-X_tlRpAAE8JSobxJ6rMOcvh",
+    "RvlD2YjK"
   ],
   "channel_counts": {
-    "AI Tools": 437,
-    "Sigma Mindset Shorts": 350
+    "AI Tools": 438,
+    "Sigma Mindset Shorts": 351
   },
   "youtube_videos": [
     {
@@ -4332,6 +4334,16 @@
       "youtube_id": "txD0DMvlUps",
       "channel": "Sigma Mindset Shorts",
       "title": "Get Obsessed With Your Goals or Stay Average"
+    },
+    {
+      "youtube_id": "b8cSNuAm9F0",
+      "channel": "AI Tools",
+      "title": "How Students Can Use AI to Earn Money Online"
+    },
+    {
+      "youtube_id": "EKBGiAUvTCs",
+      "channel": "Sigma Mindset Shorts",
+      "title": "Why Broke People Have Broke Friends"
     }
   ],
   "daily_slots": {
@@ -4341,7 +4353,8 @@
         "evening"
       ],
       "2026-12-05": [
-        "morning"
+        "morning",
+        "evening"
       ]
     },
     "Sigma Mindset Shorts": {
@@ -4350,7 +4363,8 @@
         "evening"
       ],
       "2026-12-05": [
-        "morning"
+        "morning",
+        "evening"
       ]
     }
   }
