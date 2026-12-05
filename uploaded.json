@@ -784,11 +784,13 @@
     "1FsBsSingVPjoBwizR4qEu0vSBVn-gzch",
     "R29x0aJS",
     "1w8aK1srrZhJizuWv-eUQWiw1Hja4uoA9",
-    "h2sHnQIJ"
+    "h2sHnQIJ",
+    "1bKcx0T5VCEddur40X_rDrawPpFoGgnYW",
+    "Zi8TFC6B"
   ],
   "channel_counts": {
-    "AI Tools": 436,
-    "Sigma Mindset Shorts": 349
+    "AI Tools": 437,
+    "Sigma Mindset Shorts": 350
   },
   "youtube_videos": [
     {
@@ -4320,6 +4322,16 @@
       "youtube_id": "TWvzeOCLE9w",
       "channel": "Sigma Mindset Shorts",
       "title": "The Power of Saying No to the Wrong People"
+    },
+    {
+      "youtube_id": "95LE2nURPvk",
+      "channel": "AI Tools",
+      "title": "AI Tools to Automate Your Business in 2026"
+    },
+    {
+      "youtube_id": "txD0DMvlUps",
+      "channel": "Sigma Mindset Shorts",
+      "title": "Get Obsessed With Your Goals or Stay Average"
     }
   ],
   "daily_slots": {
@@ -4327,12 +4339,18 @@
       "2026-12-04": [
         "morning",
         "evening"
+      ],
+      "2026-12-05": [
+        "morning"
       ]
     },
     "Sigma Mindset Shorts": {
       "2026-12-04": [
         "morning",
         "evening"
+      ],
+      "2026-12-05": [
+        "morning"
       ]
     }
   }
