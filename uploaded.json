@@ -792,11 +792,13 @@
     "1Uvy9_xxC1TKtro112tKBAfbJxxpZrhD7",
     "wzkFzYDI",
     "1aRXqOuo5jnvfy2rbEQMRkduN7IW61f5O",
-    "wn9j0YDI"
+    "wn9j0YDI",
+    "1Pwn7ifcZTfs_hGaVzyh-4dEDY30h0tKh",
+    "xu9x1SqZ"
   ],
   "channel_counts": {
-    "AI Tools": 440,
-    "Sigma Mindset Shorts": 353
+    "AI Tools": 441,
+    "Sigma Mindset Shorts": 354
   },
   "youtube_videos": [
     {
@@ -4368,6 +4370,16 @@
       "youtube_id": "LESefcDTsJk",
       "channel": "Sigma Mindset Shorts",
       "title": "Stop Complaining and Start Earning"
+    },
+    {
+      "youtube_id": "Uq2obD0mZfw",
+      "channel": "AI Tools",
+      "title": "AI Tools That Save You Hours Every Single Day"
+    },
+    {
+      "youtube_id": "Otp1iZfmJJI",
+      "channel": "Sigma Mindset Shorts",
+      "title": "How Successful Men Handle Failure"
     }
   ],
   "daily_slots": {
@@ -4375,12 +4387,18 @@
       "2026-12-06": [
         "morning",
         "evening"
+      ],
+      "2026-12-07": [
+        "morning"
       ]
     },
     "Sigma Mindset Shorts": {
       "2026-12-06": [
         "morning",
         "evening"
+      ],
+      "2026-12-07": [
+        "morning"
       ]
     }
   }
