@@ -796,11 +796,13 @@
     "1Pwn7ifcZTfs_hGaVzyh-4dEDY30h0tKh",
     "xu9x1SqZ",
     "1YtKNa3RbmY5R54UfKq-q81O-llqAg0U0",
-    "J6sRVC7L"
+    "J6sRVC7L",
+    "1rC-gLww_9tX5VrIsIsw6hU1Gp75hj9Ju",
+    "kn1zTY5B"
   ],
   "channel_counts": {
-    "AI Tools": 442,
-    "Sigma Mindset Shorts": 355
+    "AI Tools": 443,
+    "Sigma Mindset Shorts": 356
   },
   "youtube_videos": [
     {
@@ -4392,27 +4394,35 @@
       "youtube_id": "_Zf8gocHH1Y",
       "channel": "Sigma Mindset Shorts",
       "title": "The Wealth Mindset You Need Before 25"
+    },
+    {
+      "youtube_id": "bJvIgB6PT9I",
+      "channel": "AI Tools",
+      "title": "AI Tools That Every Content Creator Must Know"
+    },
+    {
+      "youtube_id": "tjJOWpNor3Y",
+      "channel": "Sigma Mindset Shorts",
+      "title": "Focus Is the New Currency in 2026"
     }
   ],
   "daily_slots": {
     "AI Tools": {
-      "2026-12-06": [
-        "morning",
-        "evening"
-      ],
       "2026-12-07": [
         "morning",
         "evening"
+      ],
+      "2026-12-08": [
+        "morning"
       ]
     },
     "Sigma Mindset Shorts": {
-      "2026-12-06": [
-        "morning",
-        "evening"
-      ],
       "2026-12-07": [
         "morning",
         "evening"
+      ],
+      "2026-12-08": [
+        "morning"
       ]
     }
   }
