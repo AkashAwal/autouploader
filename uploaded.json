@@ -798,11 +798,13 @@
     "1YtKNa3RbmY5R54UfKq-q81O-llqAg0U0",
     "J6sRVC7L",
     "1rC-gLww_9tX5VrIsIsw6hU1Gp75hj9Ju",
-    "kn1zTY5B"
+    "kn1zTY5B",
+    "1qBJAiotCjOFPtDtXqzKMm3HIW7ljSBky",
+    "Q7snFAyI"
   ],
   "channel_counts": {
-    "AI Tools": 443,
-    "Sigma Mindset Shorts": 356
+    "AI Tools": 444,
+    "Sigma Mindset Shorts": 357
   },
   "youtube_videos": [
     {
@@ -4404,6 +4406,16 @@
       "youtube_id": "tjJOWpNor3Y",
       "channel": "Sigma Mindset Shorts",
       "title": "Focus Is the New Currency in 2026"
+    },
+    {
+      "youtube_id": "ev0zWRZXWAk",
+      "channel": "AI Tools",
+      "title": "How AI Is Helping People Quit Their 9 to 5"
+    },
+    {
+      "youtube_id": "DQDZjB1D6EE",
+      "channel": "Sigma Mindset Shorts",
+      "title": "How to Think Like a Millionaire Every Day"
     }
   ],
   "daily_slots": {
@@ -4413,7 +4425,8 @@
         "evening"
       ],
       "2026-12-08": [
-        "morning"
+        "morning",
+        "evening"
       ]
     },
     "Sigma Mindset Shorts": {
@@ -4422,7 +4435,8 @@
         "evening"
       ],
       "2026-12-08": [
-        "morning"
+        "morning",
+        "evening"
       ]
     }
   }
