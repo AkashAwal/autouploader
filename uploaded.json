@@ -800,11 +800,13 @@
     "1rC-gLww_9tX5VrIsIsw6hU1Gp75hj9Ju",
     "kn1zTY5B",
     "1qBJAiotCjOFPtDtXqzKMm3HIW7ljSBky",
-    "Q7snFAyI"
+    "Q7snFAyI",
+    "1D71E_HTG8XmrWL4DVLDqfnf1HFHRoDe1",
+    "0m1lgQwI"
   ],
   "channel_counts": {
-    "AI Tools": 444,
-    "Sigma Mindset Shorts": 357
+    "AI Tools": 445,
+    "Sigma Mindset Shorts": 358
   },
   "youtube_videos": [
     {
@@ -4416,27 +4418,35 @@
       "youtube_id": "DQDZjB1D6EE",
       "channel": "Sigma Mindset Shorts",
       "title": "How to Think Like a Millionaire Every Day"
+    },
+    {
+      "youtube_id": "x0hrYBNyUno",
+      "channel": "AI Tools",
+      "title": "The Most Powerful AI Tools of 2026"
+    },
+    {
+      "youtube_id": "CR-0lOIwgYc",
+      "channel": "Sigma Mindset Shorts",
+      "title": "The Qualities of a High Value Man"
     }
   ],
   "daily_slots": {
     "AI Tools": {
-      "2026-12-07": [
-        "morning",
-        "evening"
-      ],
       "2026-12-08": [
         "morning",
         "evening"
+      ],
+      "2026-12-09": [
+        "morning"
       ]
     },
     "Sigma Mindset Shorts": {
-      "2026-12-07": [
-        "morning",
-        "evening"
-      ],
       "2026-12-08": [
         "morning",
         "evening"
+      ],
+      "2026-12-09": [
+        "morning"
       ]
     }
   }
