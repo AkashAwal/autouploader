@@ -814,11 +814,13 @@
     "18V9Nvq7lG6ToYSV_Hr8uvpsXQk3BSQtR",
     "l39DhAAK",
     "17dHgEU3S_A4kt-l8T2UPYP-INmOZ3Adb",
-    "UykBGKaB"
+    "UykBGKaB",
+    "13ApXC7PFY6xKPXxWIkcUramg7Wm81n5J",
+    "Iy1hDC5C"
   ],
   "channel_counts": {
-    "AI Tools": 451,
-    "Sigma Mindset Shorts": 364
+    "AI Tools": 452,
+    "Sigma Mindset Shorts": 365
   },
   "youtube_videos": [
     {
@@ -4500,6 +4502,16 @@
       "youtube_id": "MtEX3cMTVhQ",
       "channel": "Sigma Mindset Shorts",
       "title": "Discipline Is the Only Way Out of Poverty"
+    },
+    {
+      "youtube_id": "ackMXeGBg3I",
+      "channel": "AI Tools",
+      "title": "Start Your Business With These AI Tools"
+    },
+    {
+      "youtube_id": "CFIcfUZsgMY",
+      "channel": "Sigma Mindset Shorts",
+      "title": "Your Circle Is Keeping You Poor"
     }
   ],
   "daily_slots": {
@@ -4509,7 +4521,8 @@
         "evening"
       ],
       "2026-12-12": [
-        "morning"
+        "morning",
+        "evening"
       ]
     },
     "Sigma Mindset Shorts": {
@@ -4518,7 +4531,8 @@
         "evening"
       ],
       "2026-12-12": [
-        "morning"
+        "morning",
+        "evening"
       ]
     }
   }
