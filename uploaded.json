@@ -816,11 +816,13 @@
     "17dHgEU3S_A4kt-l8T2UPYP-INmOZ3Adb",
     "UykBGKaB",
     "13ApXC7PFY6xKPXxWIkcUramg7Wm81n5J",
-    "Iy1hDC5C"
+    "Iy1hDC5C",
+    "1FZ-FBkeM2fVia9MXqcpL3aOyK7bCnVFr",
+    "p78jBKaK"
   ],
   "channel_counts": {
-    "AI Tools": 452,
-    "Sigma Mindset Shorts": 365
+    "AI Tools": 453,
+    "Sigma Mindset Shorts": 366
   },
   "youtube_videos": [
     {
@@ -4512,6 +4514,16 @@
       "youtube_id": "CFIcfUZsgMY",
       "channel": "Sigma Mindset Shorts",
       "title": "Your Circle Is Keeping You Poor"
+    },
+    {
+      "youtube_id": "0kc9b2J7v9U",
+      "channel": "AI Tools",
+      "title": "Best AI Tools for Students in 2026"
+    },
+    {
+      "youtube_id": "2d5bnsO9a9M",
+      "channel": "Sigma Mindset Shorts",
+      "title": "How to Get Your Life Together in 30 Days"
     }
   ],
   "daily_slots": {
@@ -4519,12 +4531,18 @@
       "2026-12-12": [
         "morning",
         "evening"
+      ],
+      "2026-12-13": [
+        "morning"
       ]
     },
     "Sigma Mindset Shorts": {
       "2026-12-12": [
         "morning",
         "evening"
+      ],
+      "2026-12-13": [
+        "morning"
       ]
     }
   }
