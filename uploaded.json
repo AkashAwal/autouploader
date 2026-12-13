@@ -818,11 +818,13 @@
     "13ApXC7PFY6xKPXxWIkcUramg7Wm81n5J",
     "Iy1hDC5C",
     "1FZ-FBkeM2fVia9MXqcpL3aOyK7bCnVFr",
-    "p78jBKaK"
+    "p78jBKaK",
+    "117p9itdJRQf5iluoipjkb50U3mULuMaE",
+    "cz9nAKRY"
   ],
   "channel_counts": {
-    "AI Tools": 453,
-    "Sigma Mindset Shorts": 366
+    "AI Tools": 454,
+    "Sigma Mindset Shorts": 367
   },
   "youtube_videos": [
     {
@@ -4524,6 +4526,16 @@
       "youtube_id": "2d5bnsO9a9M",
       "channel": "Sigma Mindset Shorts",
       "title": "How to Get Your Life Together in 30 Days"
+    },
+    {
+      "youtube_id": "CoCmaJJ9Z10",
+      "channel": "AI Tools",
+      "title": "How to Make Money Online Using AI"
+    },
+    {
+      "youtube_id": "QKwTHhljyPs",
+      "channel": "Sigma Mindset Shorts",
+      "title": "Rich People Think Like This and Poor People Do Not"
     }
   ],
   "daily_slots": {
@@ -4533,7 +4545,8 @@
         "evening"
       ],
       "2026-12-13": [
-        "morning"
+        "morning",
+        "evening"
       ]
     },
     "Sigma Mindset Shorts": {
@@ -4542,7 +4555,8 @@
         "evening"
       ],
       "2026-12-13": [
-        "morning"
+        "morning",
+        "evening"
       ]
     }
   }
