@@ -820,11 +820,13 @@
     "1FZ-FBkeM2fVia9MXqcpL3aOyK7bCnVFr",
     "p78jBKaK",
     "117p9itdJRQf5iluoipjkb50U3mULuMaE",
-    "cz9nAKRY"
+    "cz9nAKRY",
+    "1Sua_Ikfn5sNc18Vk9eLDBtwsry_SavI0",
+    "1vtHUSLA"
   ],
   "channel_counts": {
-    "AI Tools": 454,
-    "Sigma Mindset Shorts": 367
+    "AI Tools": 455,
+    "Sigma Mindset Shorts": 368
   },
   "youtube_videos": [
     {
@@ -4536,6 +4538,16 @@
       "youtube_id": "QKwTHhljyPs",
       "channel": "Sigma Mindset Shorts",
       "title": "Rich People Think Like This and Poor People Do Not"
+    },
+    {
+      "youtube_id": "hTsLnVDd_l4",
+      "channel": "AI Tools",
+      "title": "AI Tools That Will Change Your Life in 2026"
+    },
+    {
+      "youtube_id": "NCRRzj-WumQ",
+      "channel": "Sigma Mindset Shorts",
+      "title": "The Truth About Making Money Nobody Tells You"
     }
   ],
   "daily_slots": {
@@ -4543,12 +4555,18 @@
       "2026-12-13": [
         "morning",
         "evening"
+      ],
+      "2026-12-14": [
+        "morning"
       ]
     },
     "Sigma Mindset Shorts": {
       "2026-12-13": [
         "morning",
         "evening"
+      ],
+      "2026-12-14": [
+        "morning"
       ]
     }
   }
