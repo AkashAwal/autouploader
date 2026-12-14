@@ -822,11 +822,13 @@
     "117p9itdJRQf5iluoipjkb50U3mULuMaE",
     "cz9nAKRY",
     "1Sua_Ikfn5sNc18Vk9eLDBtwsry_SavI0",
-    "1vtHUSLA"
+    "1vtHUSLA",
+    "1-rLtnVwdmuEY-g9fSprrJ9rCRP1LkSrA",
+    "gqtVmabK"
   ],
   "channel_counts": {
-    "AI Tools": 455,
-    "Sigma Mindset Shorts": 368
+    "AI Tools": 456,
+    "Sigma Mindset Shorts": 369
   },
   "youtube_videos": [
     {
@@ -4548,6 +4550,16 @@
       "youtube_id": "NCRRzj-WumQ",
       "channel": "Sigma Mindset Shorts",
       "title": "The Truth About Making Money Nobody Tells You"
+    },
+    {
+      "youtube_id": "HyNJkgHKqkI",
+      "channel": "AI Tools",
+      "title": "Top AI Tools Every Entrepreneur Must Use"
+    },
+    {
+      "youtube_id": "EIKir1yRbwY",
+      "channel": "Sigma Mindset Shorts",
+      "title": "Cut Off Low Value People and Watch Your Life Change"
     }
   ],
   "daily_slots": {
@@ -4557,7 +4569,8 @@
         "evening"
       ],
       "2026-12-14": [
-        "morning"
+        "morning",
+        "evening"
       ]
     },
     "Sigma Mindset Shorts": {
@@ -4566,7 +4579,8 @@
         "evening"
       ],
       "2026-12-14": [
-        "morning"
+        "morning",
+        "evening"
       ]
     }
   }
