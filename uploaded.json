@@ -826,11 +826,13 @@
     "1-rLtnVwdmuEY-g9fSprrJ9rCRP1LkSrA",
     "gqtVmabK",
     "118ui1mxNFBxXomc_kz-vj9tgaVH_0NJf",
-    "FykhEA4I"
+    "FykhEA4I",
+    "1FP9-9Ll2yKpVCGCAly5JBzhP0pPy38OD",
+    "B60zEC4b"
   ],
   "channel_counts": {
-    "AI Tools": 457,
-    "Sigma Mindset Shorts": 370
+    "AI Tools": 458,
+    "Sigma Mindset Shorts": 371
   },
   "youtube_videos": [
     {
@@ -4572,6 +4574,16 @@
       "youtube_id": "08C6tdA-79U",
       "channel": "Sigma Mindset Shorts",
       "title": "Focus on Yourself and the Money Will Follow"
+    },
+    {
+      "youtube_id": "VafOvWQ98To",
+      "channel": "AI Tools",
+      "title": "AI Tools to Work Smarter Not Harder in 2026"
+    },
+    {
+      "youtube_id": "exbOc3j_ThQ",
+      "channel": "Sigma Mindset Shorts",
+      "title": "Why Most People Will Never Be Wealthy"
     }
   ],
   "daily_slots": {
@@ -4581,7 +4593,8 @@
         "evening"
       ],
       "2026-12-15": [
-        "morning"
+        "morning",
+        "evening"
       ]
     },
     "Sigma Mindset Shorts": {
@@ -4590,7 +4603,8 @@
         "evening"
       ],
       "2026-12-15": [
-        "morning"
+        "morning",
+        "evening"
       ]
     }
   }
