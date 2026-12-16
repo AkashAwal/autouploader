@@ -828,11 +828,13 @@
     "118ui1mxNFBxXomc_kz-vj9tgaVH_0NJf",
     "FykhEA4I",
     "1FP9-9Ll2yKpVCGCAly5JBzhP0pPy38OD",
-    "B60zEC4b"
+    "B60zEC4b",
+    "102Xf_IEdSTfidSgdun5dxflLZkC5MQS3",
+    "crkzXKCS"
   ],
   "channel_counts": {
-    "AI Tools": 458,
-    "Sigma Mindset Shorts": 371
+    "AI Tools": 459,
+    "Sigma Mindset Shorts": 372
   },
   "youtube_videos": [
     {
@@ -4584,6 +4586,16 @@
       "youtube_id": "exbOc3j_ThQ",
       "channel": "Sigma Mindset Shorts",
       "title": "Why Most People Will Never Be Wealthy"
+    },
+    {
+      "youtube_id": "AvtfvJKS4MU",
+      "channel": "AI Tools",
+      "title": "The Best AI Tools Nobody Is Talking About"
+    },
+    {
+      "youtube_id": "k9ftdpWh9KM",
+      "channel": "Sigma Mindset Shorts",
+      "title": "The Habits of Men Who Win in Life"
     }
   ],
   "daily_slots": {
@@ -4591,12 +4603,18 @@
       "2026-12-15": [
         "morning",
         "evening"
+      ],
+      "2026-12-16": [
+        "morning"
       ]
     },
     "Sigma Mindset Shorts": {
       "2026-12-15": [
         "morning",
         "evening"
+      ],
+      "2026-12-16": [
+        "morning"
       ]
     }
   }
