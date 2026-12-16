@@ -830,11 +830,13 @@
     "1FP9-9Ll2yKpVCGCAly5JBzhP0pPy38OD",
     "B60zEC4b",
     "102Xf_IEdSTfidSgdun5dxflLZkC5MQS3",
-    "crkzXKCS"
+    "crkzXKCS",
+    "14EppWrPXr5NwI8I77iW_OQZouRC7L6-l",
+    "ImtBxQAJ"
   ],
   "channel_counts": {
-    "AI Tools": 459,
-    "Sigma Mindset Shorts": 372
+    "AI Tools": 460,
+    "Sigma Mindset Shorts": 373
   },
   "youtube_videos": [
     {
@@ -4596,6 +4598,16 @@
       "youtube_id": "k9ftdpWh9KM",
       "channel": "Sigma Mindset Shorts",
       "title": "The Habits of Men Who Win in Life"
+    },
+    {
+      "youtube_id": "N8VVBm7onnw",
+      "channel": "AI Tools",
+      "title": "How to Start a Business From Home With AI"
+    },
+    {
+      "youtube_id": "wIb8jLvES3s",
+      "channel": "Sigma Mindset Shorts",
+      "title": "Stop Wasting Time and Start Building Wealth"
     }
   ],
   "daily_slots": {
@@ -4605,7 +4617,8 @@
         "evening"
       ],
       "2026-12-16": [
-        "morning"
+        "morning",
+        "evening"
       ]
     },
     "Sigma Mindset Shorts": {
@@ -4614,7 +4627,8 @@
         "evening"
       ],
       "2026-12-16": [
-        "morning"
+        "morning",
+        "evening"
       ]
     }
   }
