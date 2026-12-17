@@ -832,11 +832,13 @@
     "102Xf_IEdSTfidSgdun5dxflLZkC5MQS3",
     "crkzXKCS",
     "14EppWrPXr5NwI8I77iW_OQZouRC7L6-l",
-    "ImtBxQAJ"
+    "ImtBxQAJ",
+    "1a42gm53BbF3zYWRrukNWhSGVWrIWz7uF",
+    "kmthAADD"
   ],
   "channel_counts": {
-    "AI Tools": 460,
-    "Sigma Mindset Shorts": 373
+    "AI Tools": 461,
+    "Sigma Mindset Shorts": 374
   },
   "youtube_videos": [
     {
@@ -4608,6 +4610,16 @@
       "youtube_id": "wIb8jLvES3s",
       "channel": "Sigma Mindset Shorts",
       "title": "Stop Wasting Time and Start Building Wealth"
+    },
+    {
+      "youtube_id": "hciMdnSRq4g",
+      "channel": "AI Tools",
+      "title": "AI Tools That Replace Your Entire Team"
+    },
+    {
+      "youtube_id": "7QhPMe0CIE4",
+      "channel": "Sigma Mindset Shorts",
+      "title": "Quality Over Quantity When It Comes to Friends"
     }
   ],
   "daily_slots": {
@@ -4615,12 +4627,18 @@
       "2026-12-16": [
         "morning",
         "evening"
+      ],
+      "2026-12-17": [
+        "morning"
       ]
     },
     "Sigma Mindset Shorts": {
       "2026-12-16": [
         "morning",
         "evening"
+      ],
+      "2026-12-17": [
+        "morning"
       ]
     }
   }
