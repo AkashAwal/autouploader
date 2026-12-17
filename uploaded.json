@@ -834,11 +834,13 @@
     "14EppWrPXr5NwI8I77iW_OQZouRC7L6-l",
     "ImtBxQAJ",
     "1a42gm53BbF3zYWRrukNWhSGVWrIWz7uF",
-    "kmthAADD"
+    "kmthAADD",
+    "1YNyOluJoiZGzEMmP7O1Dx1zANyb2czRU",
+    "9r0XDAhA"
   ],
   "channel_counts": {
-    "AI Tools": 461,
-    "Sigma Mindset Shorts": 374
+    "AI Tools": 462,
+    "Sigma Mindset Shorts": 375
   },
   "youtube_videos": [
     {
@@ -4620,6 +4622,16 @@
       "youtube_id": "7QhPMe0CIE4",
       "channel": "Sigma Mindset Shorts",
       "title": "Quality Over Quantity When It Comes to Friends"
+    },
+    {
+      "youtube_id": "GNd0bYMZiRE",
+      "channel": "AI Tools",
+      "title": "Make Money Online With These AI Tools in 2026"
+    },
+    {
+      "youtube_id": "LqBnxBhzHIs",
+      "channel": "Sigma Mindset Shorts",
+      "title": "This Is What Real Discipline Looks Like"
     }
   ],
   "daily_slots": {
@@ -4629,7 +4641,8 @@
         "evening"
       ],
       "2026-12-17": [
-        "morning"
+        "morning",
+        "evening"
       ]
     },
     "Sigma Mindset Shorts": {
@@ -4638,7 +4651,8 @@
         "evening"
       ],
       "2026-12-17": [
-        "morning"
+        "morning",
+        "evening"
       ]
     }
   }
