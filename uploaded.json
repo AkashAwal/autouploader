@@ -836,11 +836,13 @@
     "1a42gm53BbF3zYWRrukNWhSGVWrIWz7uF",
     "kmthAADD",
     "1YNyOluJoiZGzEMmP7O1Dx1zANyb2czRU",
-    "9r0XDAhA"
+    "9r0XDAhA",
+    "1aQ-kRuy6ppDnhqGedlECjZwpmgOeobKT",
+    "smkjzQ7A"
   ],
   "channel_counts": {
-    "AI Tools": 462,
-    "Sigma Mindset Shorts": 375
+    "AI Tools": 463,
+    "Sigma Mindset Shorts": 376
   },
   "youtube_videos": [
     {
@@ -4632,27 +4634,35 @@
       "youtube_id": "LqBnxBhzHIs",
       "channel": "Sigma Mindset Shorts",
       "title": "This Is What Real Discipline Looks Like"
+    },
+    {
+      "youtube_id": "dlxpssiF9gM",
+      "channel": "AI Tools",
+      "title": "AI Tools Every Freelancer Needs Right Now"
+    },
+    {
+      "youtube_id": "hO_k8oR5wTI",
+      "channel": "Sigma Mindset Shorts",
+      "title": "You Are One Decision Away From Changing Your Life"
     }
   ],
   "daily_slots": {
     "AI Tools": {
-      "2026-12-16": [
-        "morning",
-        "evening"
-      ],
       "2026-12-17": [
         "morning",
         "evening"
+      ],
+      "2026-12-18": [
+        "morning"
       ]
     },
     "Sigma Mindset Shorts": {
-      "2026-12-16": [
-        "morning",
-        "evening"
-      ],
       "2026-12-17": [
         "morning",
         "evening"
+      ],
+      "2026-12-18": [
+        "morning"
       ]
     }
   }
