@@ -838,11 +838,13 @@
     "1YNyOluJoiZGzEMmP7O1Dx1zANyb2czRU",
     "9r0XDAhA",
     "1aQ-kRuy6ppDnhqGedlECjZwpmgOeobKT",
-    "smkjzQ7A"
+    "smkjzQ7A",
+    "1Ylml0SKhjdsnqAr26ao869R12c7nqIks",
+    "Ni0lGAoI"
   ],
   "channel_counts": {
-    "AI Tools": 463,
-    "Sigma Mindset Shorts": 376
+    "AI Tools": 464,
+    "Sigma Mindset Shorts": 377
   },
   "youtube_videos": [
     {
@@ -4644,6 +4646,16 @@
       "youtube_id": "hO_k8oR5wTI",
       "channel": "Sigma Mindset Shorts",
       "title": "You Are One Decision Away From Changing Your Life"
+    },
+    {
+      "youtube_id": "sIHwMB4KVrw",
+      "channel": "AI Tools",
+      "title": "Build a Business With AI and Zero Experience"
+    },
+    {
+      "youtube_id": "s_rSpc18hek",
+      "channel": "Sigma Mindset Shorts",
+      "title": "The Difference Between Rich Men and Broke Men"
     }
   ],
   "daily_slots": {
@@ -4653,7 +4665,8 @@
         "evening"
       ],
       "2026-12-18": [
-        "morning"
+        "morning",
+        "evening"
       ]
     },
     "Sigma Mindset Shorts": {
@@ -4662,7 +4675,8 @@
         "evening"
       ],
       "2026-12-18": [
-        "morning"
+        "morning",
+        "evening"
       ]
     }
   }
