@@ -842,11 +842,13 @@
     "1Ylml0SKhjdsnqAr26ao869R12c7nqIks",
     "Ni0lGAoI",
     "1btHjI6UIisV_cW2v8F116mfph8Pv5JKV",
-    "I6t1AIZQ"
+    "I6t1AIZQ",
+    "1Oc_QiatD_K97hJs7-d0nMo481LifHUCa",
+    "Evsh3KDL"
   ],
   "channel_counts": {
-    "AI Tools": 465,
-    "Sigma Mindset Shorts": 378
+    "AI Tools": 466,
+    "Sigma Mindset Shorts": 379
   },
   "youtube_videos": [
     {
@@ -4668,6 +4670,16 @@
       "youtube_id": "SPwJs-Vq2zw",
       "channel": "Sigma Mindset Shorts",
       "title": "How Focused Men Build Generational Wealth"
+    },
+    {
+      "youtube_id": "_KY0iPvrfi0",
+      "channel": "AI Tools",
+      "title": "Secret AI Tools Successful People Use Daily"
+    },
+    {
+      "youtube_id": "QZU05kYHm2k",
+      "channel": "Sigma Mindset Shorts",
+      "title": "Stop Seeking Validation and Start Making Money"
     }
   ],
   "daily_slots": {
@@ -4677,7 +4689,8 @@
         "evening"
       ],
       "2026-12-19": [
-        "morning"
+        "morning",
+        "evening"
       ]
     },
     "Sigma Mindset Shorts": {
@@ -4686,7 +4699,8 @@
         "evening"
       ],
       "2026-12-19": [
-        "morning"
+        "morning",
+        "evening"
       ]
     }
   }
