@@ -846,11 +846,13 @@
     "1Oc_QiatD_K97hJs7-d0nMo481LifHUCa",
     "Evsh3KDL",
     "1FBik0x0DY7D3kNzsWkJc56iHh05EizuV",
-    "pj8hnSab"
+    "pj8hnSab",
+    "1dFxCcn4gt0UDrcLTi2box6xgCKjE30Oq",
+    "FvsnkaLA"
   ],
   "channel_counts": {
-    "AI Tools": 467,
-    "Sigma Mindset Shorts": 380
+    "AI Tools": 468,
+    "Sigma Mindset Shorts": 381
   },
   "youtube_videos": [
     {
@@ -4692,6 +4694,16 @@
       "youtube_id": "C_pGu68cRwA",
       "channel": "Sigma Mindset Shorts",
       "title": "The Friend Group That Will Make You Rich"
+    },
+    {
+      "youtube_id": "e607HVkxpqk",
+      "channel": "AI Tools",
+      "title": "How Students Can Use AI to Earn Money Online"
+    },
+    {
+      "youtube_id": "oN_I4UhNSdE",
+      "channel": "Sigma Mindset Shorts",
+      "title": "How to Develop an Unbreakable Mindset"
     }
   ],
   "daily_slots": {
@@ -4701,7 +4713,8 @@
         "evening"
       ],
       "2026-12-20": [
-        "morning"
+        "morning",
+        "evening"
       ]
     },
     "Sigma Mindset Shorts": {
@@ -4710,7 +4723,8 @@
         "evening"
       ],
       "2026-12-20": [
-        "morning"
+        "morning",
+        "evening"
       ]
     }
   }
