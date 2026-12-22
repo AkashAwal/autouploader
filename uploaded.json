@@ -852,11 +852,13 @@
     "119v8emJmYxWR92WQO0DJe1HJL4fEdoY-",
     "Qn8zQSxL",
     "1TahRI_Ly-rL0U73IO-OGZaWyjMUoJpAT",
-    "Un9FhAKT"
+    "Un9FhAKT",
+    "1r88xoJKtSJE7f_3pkclNlqh-ita-gfGN",
+    "MnsDVKCD"
   ],
   "channel_counts": {
-    "AI Tools": 470,
-    "Sigma Mindset Shorts": 383
+    "AI Tools": 471,
+    "Sigma Mindset Shorts": 384
   },
   "youtube_videos": [
     {
@@ -4728,6 +4730,16 @@
       "youtube_id": "aaw6HHRkFac",
       "channel": "Sigma Mindset Shorts",
       "title": "Build Yourself Before You Build Anything Else"
+    },
+    {
+      "youtube_id": "WWnkX2Z6u0U",
+      "channel": "AI Tools",
+      "title": "AI Tools That Save You Hours Every Single Day"
+    },
+    {
+      "youtube_id": "UDQkpYps8OQ",
+      "channel": "Sigma Mindset Shorts",
+      "title": "The Morning Routine That Changed My Financial Life"
     }
   ],
   "daily_slots": {
@@ -4735,12 +4747,18 @@
       "2026-12-21": [
         "morning",
         "evening"
+      ],
+      "2026-12-22": [
+        "morning"
       ]
     },
     "Sigma Mindset Shorts": {
       "2026-12-21": [
         "morning",
         "evening"
+      ],
+      "2026-12-22": [
+        "morning"
       ]
     }
   }
