@@ -856,11 +856,13 @@
     "1r88xoJKtSJE7f_3pkclNlqh-ita-gfGN",
     "MnsDVKCD",
     "1eIwcLAM8P3sdwnLGdAecXb0HrOLvfh0o",
-    "d2tRzCYJ"
+    "d2tRzCYJ",
+    "1EyQO3wlft1JWgrWFxWTq5Szbfkpzwj_7",
+    "cn0nAY5L"
   ],
   "channel_counts": {
-    "AI Tools": 472,
-    "Sigma Mindset Shorts": 385
+    "AI Tools": 473,
+    "Sigma Mindset Shorts": 386
   },
   "youtube_videos": [
     {
@@ -4752,6 +4754,16 @@
       "youtube_id": "8tIVbOTrEOg",
       "channel": "Sigma Mindset Shorts",
       "title": "Why Smart People Stay Broke and What to Do About It"
+    },
+    {
+      "youtube_id": "Lk9MJvyIxJs",
+      "channel": "AI Tools",
+      "title": "AI Tools That Every Content Creator Must Know"
+    },
+    {
+      "youtube_id": "Sq_wiYUi0BY",
+      "channel": "Sigma Mindset Shorts",
+      "title": "Real Men Build Empires Not Excuses"
     }
   ],
   "daily_slots": {
@@ -4759,12 +4771,18 @@
       "2026-12-22": [
         "morning",
         "evening"
+      ],
+      "2026-12-23": [
+        "morning"
       ]
     },
     "Sigma Mindset Shorts": {
       "2026-12-22": [
         "morning",
         "evening"
+      ],
+      "2026-12-23": [
+        "morning"
       ]
     }
   }
