@@ -858,11 +858,13 @@
     "1eIwcLAM8P3sdwnLGdAecXb0HrOLvfh0o",
     "d2tRzCYJ",
     "1EyQO3wlft1JWgrWFxWTq5Szbfkpzwj_7",
-    "cn0nAY5L"
+    "cn0nAY5L",
+    "1mEPcPgIyTHZkb-ztJw8PhQC3BZRvFBfI",
+    "J71jiKhC"
   ],
   "channel_counts": {
-    "AI Tools": 473,
-    "Sigma Mindset Shorts": 386
+    "AI Tools": 474,
+    "Sigma Mindset Shorts": 387
   },
   "youtube_videos": [
     {
@@ -4764,6 +4766,16 @@
       "youtube_id": "Sq_wiYUi0BY",
       "channel": "Sigma Mindset Shorts",
       "title": "Real Men Build Empires Not Excuses"
+    },
+    {
+      "youtube_id": "Nb3kWxgtoGg",
+      "channel": "AI Tools",
+      "title": "How AI Is Helping People Quit Their 9 to 5"
+    },
+    {
+      "youtube_id": "uyDTMApEi7Q",
+      "channel": "Sigma Mindset Shorts",
+      "title": "Your Mindset Is Your Net Worth"
     }
   ],
   "daily_slots": {
@@ -4773,7 +4785,8 @@
         "evening"
       ],
       "2026-12-23": [
-        "morning"
+        "morning",
+        "evening"
       ]
     },
     "Sigma Mindset Shorts": {
@@ -4782,7 +4795,8 @@
         "evening"
       ],
       "2026-12-23": [
-        "morning"
+        "morning",
+        "evening"
       ]
     }
   }
