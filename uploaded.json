@@ -866,11 +866,13 @@
     "1r4vKuES9m9qHg4zv-oOUodQgfDruVUSL",
     "A21XVaQQ",
     "1LC1eh8XcK58XgMtFGTgoHbiLFD0dfho-",
-    "5nsBSAhQ"
+    "5nsBSAhQ",
+    "1eO_3pjAf62LFcf44DIQIxDpRR6jOlVdS",
+    "4z9DVAjR"
   ],
   "channel_counts": {
-    "AI Tools": 477,
-    "Sigma Mindset Shorts": 390
+    "AI Tools": 478,
+    "Sigma Mindset Shorts": 391
   },
   "youtube_videos": [
     {
@@ -4812,6 +4814,16 @@
       "youtube_id": "lgj3-HfHnio",
       "channel": "Sigma Mindset Shorts",
       "title": "Get Obsessed With Your Goals or Stay Average"
+    },
+    {
+      "youtube_id": "8SHDahPJUtQ",
+      "channel": "AI Tools",
+      "title": "AI Tools for Beginners That Actually Work"
+    },
+    {
+      "youtube_id": "5PSjzvX-nH8",
+      "channel": "Sigma Mindset Shorts",
+      "title": "Why Broke People Have Broke Friends"
     }
   ],
   "daily_slots": {
@@ -4821,7 +4833,8 @@
         "evening"
       ],
       "2026-12-25": [
-        "morning"
+        "morning",
+        "evening"
       ]
     },
     "Sigma Mindset Shorts": {
@@ -4830,7 +4843,8 @@
         "evening"
       ],
       "2026-12-25": [
-        "morning"
+        "morning",
+        "evening"
       ]
     }
   }
