@@ -870,11 +870,13 @@
     "1eO_3pjAf62LFcf44DIQIxDpRR6jOlVdS",
     "4z9DVAjR",
     "1RZVciOPlV-FYfEAHhlU6jWnrQHoqbbOJ",
-    "g3kxyISB"
+    "g3kxyISB",
+    "13urxA2t3a9tlvTloAiRYSR1IJLMQpQzB",
+    "1ntjxIBA"
   ],
   "channel_counts": {
-    "AI Tools": 479,
-    "Sigma Mindset Shorts": 392
+    "AI Tools": 480,
+    "Sigma Mindset Shorts": 393
   },
   "youtube_videos": [
     {
@@ -4836,6 +4838,16 @@
       "youtube_id": "APUDkDXStdI",
       "channel": "Sigma Mindset Shorts",
       "title": "The Silent Moves That Build Real Wealth"
+    },
+    {
+      "youtube_id": "h4hHbydxniQ",
+      "channel": "AI Tools",
+      "title": "AI Tools That Are Completely Free and Incredibly Powerful"
+    },
+    {
+      "youtube_id": "6DTDbkTyzp4",
+      "channel": "Sigma Mindset Shorts",
+      "title": "Stop Complaining and Start Earning"
     }
   ],
   "daily_slots": {
@@ -4845,7 +4857,8 @@
         "evening"
       ],
       "2026-12-26": [
-        "morning"
+        "morning",
+        "evening"
       ]
     },
     "Sigma Mindset Shorts": {
@@ -4854,7 +4867,8 @@
         "evening"
       ],
       "2026-12-26": [
-        "morning"
+        "morning",
+        "evening"
       ]
     }
   }
