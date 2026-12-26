@@ -868,11 +868,13 @@
     "1LC1eh8XcK58XgMtFGTgoHbiLFD0dfho-",
     "5nsBSAhQ",
     "1eO_3pjAf62LFcf44DIQIxDpRR6jOlVdS",
-    "4z9DVAjR"
+    "4z9DVAjR",
+    "1RZVciOPlV-FYfEAHhlU6jWnrQHoqbbOJ",
+    "g3kxyISB"
   ],
   "channel_counts": {
-    "AI Tools": 478,
-    "Sigma Mindset Shorts": 391
+    "AI Tools": 479,
+    "Sigma Mindset Shorts": 392
   },
   "youtube_videos": [
     {
@@ -4824,6 +4826,16 @@
       "youtube_id": "5PSjzvX-nH8",
       "channel": "Sigma Mindset Shorts",
       "title": "Why Broke People Have Broke Friends"
+    },
+    {
+      "youtube_id": "X5RXrPWHjOw",
+      "channel": "AI Tools",
+      "title": "How to Use AI to Build Multiple Income Streams"
+    },
+    {
+      "youtube_id": "APUDkDXStdI",
+      "channel": "Sigma Mindset Shorts",
+      "title": "The Silent Moves That Build Real Wealth"
     }
   ],
   "daily_slots": {
@@ -4831,12 +4843,18 @@
       "2026-12-25": [
         "morning",
         "evening"
+      ],
+      "2026-12-26": [
+        "morning"
       ]
     },
     "Sigma Mindset Shorts": {
       "2026-12-25": [
         "morning",
         "evening"
+      ],
+      "2026-12-26": [
+        "morning"
       ]
     }
   }
