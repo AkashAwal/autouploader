@@ -874,11 +874,13 @@
     "13urxA2t3a9tlvTloAiRYSR1IJLMQpQzB",
     "1ntjxIBA",
     "1mkw3wulMvUlEJ9A1hkscO3s4ndOuqk_e",
-    "gjlzQCLL"
+    "gjlzQCLL",
+    "1Vxw7qbl2l4fHwsgZZIEk-6bupnOxOoue",
+    "w2sFWQLY"
   ],
   "channel_counts": {
-    "AI Tools": 481,
-    "Sigma Mindset Shorts": 394
+    "AI Tools": 482,
+    "Sigma Mindset Shorts": 395
   },
   "youtube_videos": [
     {
@@ -4860,6 +4862,16 @@
       "youtube_id": "wApLi-78fRk",
       "channel": "Sigma Mindset Shorts",
       "title": "How Successful Men Handle Failure"
+    },
+    {
+      "youtube_id": "YgMFXDL4xZU",
+      "channel": "AI Tools",
+      "title": "Start Your Business With These AI Tools"
+    },
+    {
+      "youtube_id": "5GZc-tnvNxY",
+      "channel": "Sigma Mindset Shorts",
+      "title": "The Wealth Mindset You Need Before 25"
     }
   ],
   "daily_slots": {
@@ -4869,7 +4881,8 @@
         "evening"
       ],
       "2026-12-27": [
-        "morning"
+        "morning",
+        "evening"
       ]
     },
     "Sigma Mindset Shorts": {
@@ -4878,7 +4891,8 @@
         "evening"
       ],
       "2026-12-27": [
-        "morning"
+        "morning",
+        "evening"
       ]
     }
   }
