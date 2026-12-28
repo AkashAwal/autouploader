@@ -878,11 +878,13 @@
     "1Vxw7qbl2l4fHwsgZZIEk-6bupnOxOoue",
     "w2sFWQLY",
     "1JuAmoFFhcIgBXOJjjfbTSDZf-OPUvnah",
-    "x6s3FIAQ"
+    "x6s3FIAQ",
+    "1TqefWtjCXvuCQdHmboWc7KHRQ-0L7-_N",
+    "Iu8nWABQ"
   ],
   "channel_counts": {
-    "AI Tools": 483,
-    "Sigma Mindset Shorts": 396
+    "AI Tools": 484,
+    "Sigma Mindset Shorts": 397
   },
   "youtube_videos": [
     {
@@ -4884,6 +4886,16 @@
       "youtube_id": "mejOSnJez6w",
       "channel": "Sigma Mindset Shorts",
       "title": "Focus Is the New Currency in 2026"
+    },
+    {
+      "youtube_id": "1uS73PvLgTg",
+      "channel": "AI Tools",
+      "title": "How to Make Money Online Using AI"
+    },
+    {
+      "youtube_id": "RyFhATx7qC4",
+      "channel": "Sigma Mindset Shorts",
+      "title": "How to Think Like a Millionaire Every Day"
     }
   ],
   "daily_slots": {
@@ -4893,7 +4905,8 @@
         "evening"
       ],
       "2026-12-28": [
-        "morning"
+        "morning",
+        "evening"
       ]
     },
     "Sigma Mindset Shorts": {
@@ -4902,7 +4915,8 @@
         "evening"
       ],
       "2026-12-28": [
-        "morning"
+        "morning",
+        "evening"
       ]
     }
   }
