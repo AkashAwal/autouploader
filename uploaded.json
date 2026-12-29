@@ -882,11 +882,13 @@
     "1TqefWtjCXvuCQdHmboWc7KHRQ-0L7-_N",
     "Iu8nWABQ",
     "1RCOIYH6DIn-rHhpzeZYhYZvPNWqwp_tr",
-    "Zj01iI4A"
+    "Zj01iI4A",
+    "12Lxd4pTD0oEbqPuoosp39-AvHMC5lIcA",
+    "UrtDnaya"
   ],
   "channel_counts": {
-    "AI Tools": 485,
-    "Sigma Mindset Shorts": 398
+    "AI Tools": 486,
+    "Sigma Mindset Shorts": 399
   },
   "youtube_videos": [
     {
@@ -4908,6 +4910,16 @@
       "youtube_id": "2iJkVtOQpRU",
       "channel": "Sigma Mindset Shorts",
       "title": "The Qualities of a High Value Man"
+    },
+    {
+      "youtube_id": "QLFNOkKhDTE",
+      "channel": "AI Tools",
+      "title": "Top AI Tools Every Entrepreneur Must Use"
+    },
+    {
+      "youtube_id": "DxGe4Pfn_sU",
+      "channel": "Sigma Mindset Shorts",
+      "title": "Surround Yourself With Winners or Stay Losing"
     }
   ],
   "daily_slots": {
@@ -4917,7 +4929,8 @@
         "evening"
       ],
       "2026-12-29": [
-        "morning"
+        "morning",
+        "evening"
       ]
     },
     "Sigma Mindset Shorts": {
@@ -4926,7 +4939,8 @@
         "evening"
       ],
       "2026-12-29": [
-        "morning"
+        "morning",
+        "evening"
       ]
     }
   }
