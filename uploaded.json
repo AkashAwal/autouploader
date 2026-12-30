@@ -886,11 +886,13 @@
     "12Lxd4pTD0oEbqPuoosp39-AvHMC5lIcA",
     "UrtDnaya",
     "1creuIH-YPNypcNDRsWbFaHfnG-KWe_lB",
-    "ku8D0CxQ"
+    "ku8D0CxQ",
+    "1Q5GYQvEJRI5YE2yWIWOfSlIoAHGgIy4j",
+    "gy1TxAKC"
   ],
   "channel_counts": {
-    "AI Tools": 487,
-    "Sigma Mindset Shorts": 400
+    "AI Tools": 488,
+    "Sigma Mindset Shorts": 401
   },
   "youtube_videos": [
     {
@@ -4932,6 +4934,16 @@
       "youtube_id": "dVSB3LBq_Bg",
       "channel": "Sigma Mindset Shorts",
       "title": "Get Uncomfortable or Stay Broke Forever"
+    },
+    {
+      "youtube_id": "w7DpJ623K8U",
+      "channel": "AI Tools",
+      "title": "AI Tools to Work Smarter Not Harder in 2026"
+    },
+    {
+      "youtube_id": "jCUfwAPIbPI",
+      "channel": "Sigma Mindset Shorts",
+      "title": "This Is Why You Are Still Broke"
     }
   ],
   "daily_slots": {
@@ -4941,7 +4953,8 @@
         "evening"
       ],
       "2026-12-30": [
-        "morning"
+        "morning",
+        "evening"
       ]
     },
     "Sigma Mindset Shorts": {
@@ -4950,7 +4963,8 @@
         "evening"
       ],
       "2026-12-30": [
-        "morning"
+        "morning",
+        "evening"
       ]
     }
   }
