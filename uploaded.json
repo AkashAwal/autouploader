@@ -884,11 +884,13 @@
     "1RCOIYH6DIn-rHhpzeZYhYZvPNWqwp_tr",
     "Zj01iI4A",
     "12Lxd4pTD0oEbqPuoosp39-AvHMC5lIcA",
-    "UrtDnaya"
+    "UrtDnaya",
+    "1creuIH-YPNypcNDRsWbFaHfnG-KWe_lB",
+    "ku8D0CxQ"
   ],
   "channel_counts": {
-    "AI Tools": 486,
-    "Sigma Mindset Shorts": 399
+    "AI Tools": 487,
+    "Sigma Mindset Shorts": 400
   },
   "youtube_videos": [
     {
@@ -4920,6 +4922,16 @@
       "youtube_id": "DxGe4Pfn_sU",
       "channel": "Sigma Mindset Shorts",
       "title": "Surround Yourself With Winners or Stay Losing"
+    },
+    {
+      "youtube_id": "YF922dDqx7s",
+      "channel": "AI Tools",
+      "title": "Free AI Tools to Grow Your Business Fast"
+    },
+    {
+      "youtube_id": "dVSB3LBq_Bg",
+      "channel": "Sigma Mindset Shorts",
+      "title": "Get Uncomfortable or Stay Broke Forever"
     }
   ],
   "daily_slots": {
@@ -4927,12 +4939,18 @@
       "2026-12-29": [
         "morning",
         "evening"
+      ],
+      "2026-12-30": [
+        "morning"
       ]
     },
     "Sigma Mindset Shorts": {
       "2026-12-29": [
         "morning",
         "evening"
+      ],
+      "2026-12-30": [
+        "morning"
       ]
     }
   }
