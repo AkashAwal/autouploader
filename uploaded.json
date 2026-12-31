@@ -890,11 +890,13 @@
     "1Q5GYQvEJRI5YE2yWIWOfSlIoAHGgIy4j",
     "gy1TxAKC",
     "1fVVEiKOGrjK2RGcu9ZJgjXvHnKg38lg7",
-    "4nlBVaqJ"
+    "4nlBVaqJ",
+    "1010ecXm4lTeRyEh9nV6SotcT-5aXsd0D",
+    "tzshWA7J"
   ],
   "channel_counts": {
-    "AI Tools": 489,
-    "Sigma Mindset Shorts": 402
+    "AI Tools": 490,
+    "Sigma Mindset Shorts": 403
   },
   "youtube_videos": [
     {
@@ -4956,6 +4958,16 @@
       "youtube_id": "11uD2ceJ-GE",
       "channel": "Sigma Mindset Shorts",
       "title": "The Mindset That Separates the Rich From the Poor"
+    },
+    {
+      "youtube_id": "CmNPdVVP77Y",
+      "channel": "AI Tools",
+      "title": "How to Start a Business From Home With AI"
+    },
+    {
+      "youtube_id": "jlPeqh6E_GU",
+      "channel": "Sigma Mindset Shorts",
+      "title": "Stop Being Average and Start Getting Rich"
     }
   ],
   "daily_slots": {
@@ -4965,7 +4977,8 @@
         "evening"
       ],
       "2026-12-31": [
-        "morning"
+        "morning",
+        "evening"
       ]
     },
     "Sigma Mindset Shorts": {
@@ -4974,7 +4987,8 @@
         "evening"
       ],
       "2026-12-31": [
-        "morning"
+        "morning",
+        "evening"
       ]
     }
   }
