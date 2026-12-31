@@ -888,11 +888,13 @@
     "1creuIH-YPNypcNDRsWbFaHfnG-KWe_lB",
     "ku8D0CxQ",
     "1Q5GYQvEJRI5YE2yWIWOfSlIoAHGgIy4j",
-    "gy1TxAKC"
+    "gy1TxAKC",
+    "1fVVEiKOGrjK2RGcu9ZJgjXvHnKg38lg7",
+    "4nlBVaqJ"
   ],
   "channel_counts": {
-    "AI Tools": 488,
-    "Sigma Mindset Shorts": 401
+    "AI Tools": 489,
+    "Sigma Mindset Shorts": 402
   },
   "youtube_videos": [
     {
@@ -4944,6 +4946,16 @@
       "youtube_id": "jCUfwAPIbPI",
       "channel": "Sigma Mindset Shorts",
       "title": "This Is Why You Are Still Broke"
+    },
+    {
+      "youtube_id": "4G63742iF3U",
+      "channel": "AI Tools",
+      "title": "The Best AI Tools Nobody Is Talking About"
+    },
+    {
+      "youtube_id": "11uD2ceJ-GE",
+      "channel": "Sigma Mindset Shorts",
+      "title": "The Mindset That Separates the Rich From the Poor"
     }
   ],
   "daily_slots": {
@@ -4951,12 +4963,18 @@
       "2026-12-30": [
         "morning",
         "evening"
+      ],
+      "2026-12-31": [
+        "morning"
       ]
     },
     "Sigma Mindset Shorts": {
       "2026-12-30": [
         "morning",
         "evening"
+      ],
+      "2026-12-31": [
+        "morning"
       ]
     }
   }
