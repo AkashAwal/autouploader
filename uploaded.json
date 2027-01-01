@@ -892,11 +892,13 @@
     "1fVVEiKOGrjK2RGcu9ZJgjXvHnKg38lg7",
     "4nlBVaqJ",
     "1010ecXm4lTeRyEh9nV6SotcT-5aXsd0D",
-    "tzshWA7J"
+    "tzshWA7J",
+    "1bHQw3F24KWWkrARVGxUVCbkmZs4Zo4DM",
+    "B3lRDCxT"
   ],
   "channel_counts": {
-    "AI Tools": 490,
-    "Sigma Mindset Shorts": 403
+    "AI Tools": 491,
+    "Sigma Mindset Shorts": 404
   },
   "youtube_videos": [
     {
@@ -4968,6 +4970,16 @@
       "youtube_id": "jlPeqh6E_GU",
       "channel": "Sigma Mindset Shorts",
       "title": "Stop Being Average and Start Getting Rich"
+    },
+    {
+      "youtube_id": "I1L-oqbZ4Vc",
+      "channel": "AI Tools",
+      "title": "AI Tools That Replace Your Entire Team"
+    },
+    {
+      "youtube_id": "R7Tgd6lpm4A",
+      "channel": "Sigma Mindset Shorts",
+      "title": "Discipline Is the Only Way Out of Poverty"
     }
   ],
   "daily_slots": {
@@ -4975,12 +4987,18 @@
       "2026-12-31": [
         "morning",
         "evening"
+      ],
+      "2027-01-01": [
+        "morning"
       ]
     },
     "Sigma Mindset Shorts": {
       "2026-12-31": [
         "morning",
         "evening"
+      ],
+      "2027-01-01": [
+        "morning"
       ]
     }
   }
