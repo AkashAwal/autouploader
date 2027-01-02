@@ -898,11 +898,13 @@
     "1VLadrcPLmhp1H_f7ufxdHdQIPW1q9gm3",
     "YitRAK4K",
     "1vjlZ3jWaVCpwsdfMYs6q2nBRcPRwoZs8",
-    "Fi9xCAqI"
+    "Fi9xCAqI",
+    "1q0cgHsF__XdeWvQD2za8dvlj2yDPuQx6",
+    "1rslTQTJ"
   ],
   "channel_counts": {
-    "AI Tools": 493,
-    "Sigma Mindset Shorts": 406
+    "AI Tools": 494,
+    "Sigma Mindset Shorts": 407
   },
   "youtube_videos": [
     {
@@ -5004,6 +5006,16 @@
       "youtube_id": "1RFiOa6DbhE",
       "channel": "Sigma Mindset Shorts",
       "title": "How to Get Your Life Together in 30 Days"
+    },
+    {
+      "youtube_id": "0GiNRkL8Vwk",
+      "channel": "AI Tools",
+      "title": "Build a Business With AI and Zero Experience"
+    },
+    {
+      "youtube_id": "pge7xs--4sg",
+      "channel": "Sigma Mindset Shorts",
+      "title": "Rich People Think Like This and Poor People Do Not"
     }
   ],
   "daily_slots": {
@@ -5013,7 +5025,8 @@
         "evening"
       ],
       "2027-01-02": [
-        "morning"
+        "morning",
+        "evening"
       ]
     },
     "Sigma Mindset Shorts": {
@@ -5022,7 +5035,8 @@
         "evening"
       ],
       "2027-01-02": [
-        "morning"
+        "morning",
+        "evening"
       ]
     }
   }
