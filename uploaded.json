@@ -896,11 +896,13 @@
     "1bHQw3F24KWWkrARVGxUVCbkmZs4Zo4DM",
     "B3lRDCxT",
     "1VLadrcPLmhp1H_f7ufxdHdQIPW1q9gm3",
-    "YitRAK4K"
+    "YitRAK4K",
+    "1vjlZ3jWaVCpwsdfMYs6q2nBRcPRwoZs8",
+    "Fi9xCAqI"
   ],
   "channel_counts": {
-    "AI Tools": 492,
-    "Sigma Mindset Shorts": 405
+    "AI Tools": 493,
+    "Sigma Mindset Shorts": 406
   },
   "youtube_videos": [
     {
@@ -4992,6 +4994,16 @@
       "youtube_id": "508EYAbB440",
       "channel": "Sigma Mindset Shorts",
       "title": "Your Circle Is Keeping You Poor"
+    },
+    {
+      "youtube_id": "WEwhIKlIc3o",
+      "channel": "AI Tools",
+      "title": "AI Tools Every Freelancer Needs Right Now"
+    },
+    {
+      "youtube_id": "1RFiOa6DbhE",
+      "channel": "Sigma Mindset Shorts",
+      "title": "How to Get Your Life Together in 30 Days"
     }
   ],
   "daily_slots": {
@@ -4999,12 +5011,18 @@
       "2027-01-01": [
         "morning",
         "evening"
+      ],
+      "2027-01-02": [
+        "morning"
       ]
     },
     "Sigma Mindset Shorts": {
       "2027-01-01": [
         "morning",
         "evening"
+      ],
+      "2027-01-02": [
+        "morning"
       ]
     }
   }
